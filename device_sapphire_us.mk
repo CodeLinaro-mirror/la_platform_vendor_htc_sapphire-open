@@ -18,6 +18,6 @@
 
 PRODUCT_COPY_FILES += \
         vendor/htc/sapphire-open/proprietary/AudioPara4.csv:system/etc/AudioPara4.csv \
-	vendor/htc/sapphire-open/proprietary/gps.conf:system/etc/gps.conf
+	vendor/htc/sapphire-open/proprietary/gps.conf_US:system/etc/gps.conf
 
 include vendor/htc/sapphire-open/device_sapphire.mk
